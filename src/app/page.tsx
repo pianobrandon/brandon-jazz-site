@@ -99,23 +99,9 @@ export default function BrandonNelsonJazzSite() {
 
         <div className="max-w-4xl mx-auto space-y-6">
           {[
-            {
-              venue: 'Xport Lounge w/ Zach Connolly',
-              date: 'November 19th, 2026',
-              time: '7-9pm',
             },
             {
-              venue: 'Keys Lounge w/ Tip Top',
-              date: 'December 5th, 2026',
-              time: '10pm-midnight',
-            },
-            {
-              venue: 'Xport Lounge w/ Edan Krolewicz',
-              date: 'December 10th, 2026',
-              time: '7-9pm',
-            },
-            {
-              venue: 'Xport Lounge w/ Edan Krolewicz',
+              venue: 'Xport Lounge w/ Matt Sazima',
               date: 'December 17th, 2026',
               time: '7-9pm',
             },
