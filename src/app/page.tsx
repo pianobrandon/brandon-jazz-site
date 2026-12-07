@@ -99,7 +99,6 @@ export default function BrandonNelsonJazzSite() {
 
         <div className="max-w-4xl mx-auto space-y-6">
           {[
-            },
             {
               venue: 'Xport Lounge w/ Matt Sazima',
               date: 'December 17th, 2026',
